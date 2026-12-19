@@ -19,7 +19,6 @@ public class HardEnchantmentClient {
 
     @SubscribeEvent
     static void onClientSetup(FMLClientSetupEvent event) {
-        HardEnchantment.LOGGER.info("HELLO FROM CLIENT SETUP");
-        HardEnchantment.LOGGER.info("MINECRAFT NAME >> {}", Minecraft.getInstance().getUser().getName());
+        HardEnchantment.LOGGER.info("HardEnchantment client side OK!");;
     }
 }
