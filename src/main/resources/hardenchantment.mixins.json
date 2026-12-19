@@ -1,8 +1,11 @@
 {
   "required": true,
-  "package": "org.niki.hardenchantment.mixin",
+  "package": "org.niki.hardenchantment.Event.Enchant",
   "compatibilityLevel": "JAVA_21",
-  "mixins": [],
+  "refmap": "hardenchantment.refmap.json",
+  "mixins": [
+    "EnchantmentMenuMixin"
+  ],
   "injectors": {
     "defaultRequire": 1
   },
