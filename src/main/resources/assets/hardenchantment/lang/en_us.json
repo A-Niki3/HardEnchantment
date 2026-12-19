@@ -1,0 +1,13 @@
+{
+  "itemGroup.hardenchantment": "Example Mod Tab",
+  "block.hardenchantment.example_block": "Example Block",
+  "item.hardenchantment.example_item": "Example Item",
+
+  "hardenchantment.configuration.title": "HardEnchantment Configs",
+  "hardenchantment.configuration.section.hardenchantment.common.toml": "HardEnchantment Configs",
+  "hardenchantment.configuration.section.hardenchantment.common.toml.title": "HardEnchantment Configs",
+  "hardenchantment.configuration.items": "Item List",
+  "hardenchantment.configuration.logDirtBlock": "Log Dirt Block",
+  "hardenchantment.configuration.magicNumberIntroduction": "Magic Number Text",
+  "hardenchantment.configuration.magicNumber": "Magic Number"
+}
