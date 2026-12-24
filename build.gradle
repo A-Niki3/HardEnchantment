@@ -78,6 +78,8 @@ configurations {
 
 dependencies {
     //annotationProcessor 'org.spongepowered:mixin:0.8.7:processor'
+    compileOnly fileTree(dir: 'libs', include: ['*.jar'])
+    localRuntime fileTree(dir: 'libs', include:['*.jar'])
 }
 
 var generateModMetadata = tasks.register("generateModMetadata", ProcessResources) {
