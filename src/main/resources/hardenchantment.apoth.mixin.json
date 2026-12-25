@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "org.niki.hardenchantment.Event.Enchant",
+  "compatibilityLevel": "JAVA_21",
+  "plugin": "org.niki.hardenchantment.Event.Enchant.HardEnchantmentMixinPlugin",
+  "mixins": [
+    "ApothEnchantmentMenuMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
