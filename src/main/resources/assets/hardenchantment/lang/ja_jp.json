@@ -1,0 +1,6 @@
+{
+  "hardenchantment.configuration.enabled": "ハードエンチャント有効化",
+  "hardenchantment.configuration.enabled.tooltip": "Default:[オン]",
+  "hardenchantment.configuration.xp_correction": "経験値取得量補正率",
+  "hardenchantment.configuration.xp_correction.tooltip": "Default:[100]"
+}
